@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: LGPL-3.0-only WITH LGPL-3.0-linking-exception -->
+
 # cjry
 
 Journey — the member-side lobby path.
@@ -34,3 +36,7 @@ Authenticated, Lobby (Missing / Ready), GateInProgress, Issuing, CredentialCurre
 - Initial pins work; unconfigured pin-change and provider paths are refused.
 - Full line and branch coverage with real round trips and no mocks of its own logic, including injected delay, duplication, loss, cancellation, clock regression, corruption, and storage conflicts.
 - Per-community isolation with nothing exported across communities; bounded inputs and work; errors omit identifiers, plaintext, and secrets; uncertain outcomes reconcile without regenerating keys, proofs, or effects.
+
+## Licence
+
+LGPL-3.0-only WITH LGPL-3.0-linking-exception. See [LICENSE.md](LICENSE.md).
